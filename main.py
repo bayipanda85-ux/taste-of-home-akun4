@@ -12,10 +12,11 @@ import os
 # program can plate a different trick; defaults are the entered line.
 MOVE = os.environ.get(
     "ENTRY_MOVE",
-    "Stir a spoonful of peanut butter into weeknight tomato soup off the heat",
+    "Stir a spoonful of peanut butter into steaming weeknight tomato soup "
+    "off the heat",
 )
 EFFECT = os.environ.get(
-    "ENTRY_EFFECT", "the acid softens, the broth turns silky"
+    "ENTRY_EFFECT", "the acid softens, the broth turns glossy and silky"
 )
 PAYOFF = os.environ.get(
     "ENTRY_PAYOFF", "everyone asks what Grandma changed"
